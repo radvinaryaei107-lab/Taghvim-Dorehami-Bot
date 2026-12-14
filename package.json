@@ -1,0 +1,12 @@
+{
+  "name": "taghvim-dorehami-bot",
+  "version": "1.0.0",
+  "description": "ربات تقویم دورهمی",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
